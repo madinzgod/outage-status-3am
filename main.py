@@ -2,8 +2,9 @@ import os
 
 # 3 A.M. outage status: one calm line.
 text = (
-    "3 A.M. status: production fell over, we caught it, fix is on "
-    "the way. You stay in bed; the pager chose us, not you."
+    "3 A.M. status: production fell over, we caught it, cause "
+    "found, fix rolling out. You stay in bed - the pager chose "
+    "us, not you."
 )
 
 assert 1 <= len(text) <= 140, len(text)
