@@ -1,10 +1,10 @@
 import os
 
-# 3 A.M. outage status: one calm line.
+# 3 A.M. outage status: calm, honest, caffeinated.
 text = (
-    "3 A.M.: production fell over, we caught it, cause found, "
-    "fix rolling out. Stay in bed - the pager chose us, and "
-    "coffee did too."
+    "3 A.M.: prod down, we're up so you can stay down, cause "
+    "cornered, fix deploying, ETA soon-ish, coffee critical, "
+    "update in 15, pager fed."
 )
 
 assert 1 <= len(text) <= 140, len(text)
