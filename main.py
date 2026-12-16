@@ -2,8 +2,8 @@ import os
 
 # 3 A.M. outage status: one calm line.
 text = (
-    "It's 3 A.M., production is down, and our on-call engineer is "
-    "awake so you don't have to be. Fix in progress, updates here."
+    "We're down at 3 A.M., cause identified, fix in progress. No "
+    "action needed from you - coffee is doing its job on our end."
 )
 
 assert 1 <= len(text) <= 140, len(text)
