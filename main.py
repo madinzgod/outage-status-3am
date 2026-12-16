@@ -1,10 +1,10 @@
 import os
 
-# 3 A.M. outage status: calm, honest, caffeinated.
+# 3 A.M. outage status: every clause earns its characters.
 text = (
-    "3 A.M.: prod down, we're up so you can stay down, cause "
-    "cornered, fix deploying, ETA soon-ish, coffee critical, "
-    "update in 15, pager fed."
+    "3:07 A.M.: prod down, we're up so you needn't be. Cause "
+    "cornered, fix deploying, coffee IV'd, pager fed. Update "
+    "3:22. Sleep — night's ours."
 )
 
 assert 1 <= len(text) <= 140, len(text)
